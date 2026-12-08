@@ -1,0 +1,12 @@
+# Python dependencies for the detection and evaluation scripts.
+# Pin these to the exact versions from the machine that produced the
+# paper's results before archiving, so reviewers reproduce them exactly.
+#
+# Tested with Python 3.10+.
+
+numpy
+pandas
+scikit-learn
+matplotlib
+scipy
+joblib
